@@ -1,0 +1,58 @@
+{
+  "name": "homeschool-transcript-maker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free homeschool high school transcript maker: fill in courses and grades, get a one-page PDF with GPA and credits worked out. Runs in the browser; nothing is uploaded.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Year-bound/homeschool-transcript-maker.git"
+  },
+  "homepage": "https://github.com/Year-bound/homeschool-transcript-maker",
+  "bugs": {
+    "url": "https://github.com/Year-bound/homeschool-transcript-maker/issues"
+  },
+  "keywords": [
+    "homeschool",
+    "transcript",
+    "high-school-transcript",
+    "gpa",
+    "credits",
+    "pdf",
+    "react",
+    "vite"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.2",
+    "vitest": "^4.1.12"
+  }
+}
