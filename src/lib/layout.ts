@@ -123,7 +123,7 @@ function blankText(data: TranscriptData): TranscriptText {
     footnotes: [],
     certification: `I certify that this is a true and accurate record of ${FILL}${FILL}’s high school work.`,
     signer: "Parent and administrator",
-    footer: "Parent-issued record",
+    footer: "Parent-issued record · Made with Yearbound (yearbound.org)",
   };
 }
 
@@ -230,7 +230,7 @@ export function transcriptText(data: TranscriptData, opts: TranscriptOptions = {
     footnotes,
     certification: `I certify that this is a true and accurate record of ${s.legalName.trim()}’s high school work.`,
     signer: title ? `${s.parentName.trim()}, ${title}` : s.parentName.trim(),
-    footer: "Parent-issued record",
+    footer: "Parent-issued record · Made with Yearbound (yearbound.org)",
   };
 }
 
