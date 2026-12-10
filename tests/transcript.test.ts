@@ -10,7 +10,7 @@ import type { Course, CourseType, TranscriptData, YearKey } from "../src/lib/typ
 import { check, firstName, pdfFilename, possessive } from "../src/lib/validate";
 import { assertPages } from "./pages";
 
-const FOOTER = "Parent-issued record";
+const FOOTER = "Parent-issued record · Made with Yearbound (yearbound.org)";
 function course(year: YearKey, name: string, grade: string, credits = 100, type: CourseType = "standard", college = ""): Course {
   return { ...newCourse(year, name), grade, credits, type, college };
 }
