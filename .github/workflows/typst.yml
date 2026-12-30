@@ -1,0 +1,28 @@
+name: typst
+on:
+  push:
+    paths: ['typst/**', '.github/workflows/typst.yml']
+  pull_request:
+    paths: ['typst/**']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: typst-community/setup-typst@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter
+      - name: Compile the template as a user would get it
+        run: |
+          dir="$HOME/.local/share/typst/packages/preview/yearbound-transcript/0.1.0"
+          mkdir -p "$dir" out && cp -R typst/. "$dir"
+          cp typst/template/main.typ out/main.typ
+          typst compile out/main.typ out/transcript.pdf
+          typst compile --ppi 150 out/main.typ out/thumbnail.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: transcript
+          path: |
+            out/transcript.pdf
+            out/thumbnail.png
