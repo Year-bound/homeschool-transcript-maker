@@ -12,6 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: typst-community/setup-typst@v4
+        with:
+          typst-version: '0.15.0'
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter
       - name: Compile the template as a user would get it
         run: |
