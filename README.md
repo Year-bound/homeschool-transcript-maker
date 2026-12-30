@@ -28,6 +28,10 @@ Makes a one-page high school transcript PDF with GPA and credits worked out. Fre
 - The grading key and what one credit means print on the transcript. It's a parent-issued record, signed by hand.
 - The PDF uses the standard PDF fonts (Times and Helvetica). Characters they can't print (for example Chinese or Arabic names) are listed before you download.
 
+## Templates
+
+Prefer to typeset it yourself? There is a [Typst version](typst/) that adds up credits and GPA, and a [LaTeX version](latex/).
+
 ## Run it locally
 
 Needs Node 20 or later.
