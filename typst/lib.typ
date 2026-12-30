@@ -84,7 +84,7 @@
   text(size: 24pt, weight: 500, tracking: -0.4pt)[High school transcript]
   v(16pt)
   grid(
-    columns: (auto, 1fr, auto, 1fr),
+    columns: (auto, 1fr, auto, 1.5fr),
     column-gutter: (12pt, 24pt, 12pt),
     row-gutter: 8pt,
     text(fill: soft)[Student], student, text(fill: soft)[School], school,

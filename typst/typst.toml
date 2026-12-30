@@ -10,7 +10,7 @@ repository = "https://github.com/Year-bound/homeschool-transcript-maker"
 keywords = ["homeschool", "transcript", "gpa", "high school"]
 categories = ["office"]
 disciplines = ["education"]
-compiler = "0.13.0"
+compiler = "0.15.1"
 
 [template]
 path = "template"
