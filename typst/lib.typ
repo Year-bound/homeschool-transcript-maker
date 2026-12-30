@@ -40,9 +40,9 @@
 
 #let year-block(year, points) = {
   let t = totals(year.courses, points)
-  let row = (left, middle, right) => block(
+  let row = (name, mark, amount) => block(
     width: 100%, inset: (x: 8pt), spacing: 0pt,
-    grid(columns: (1fr, 34pt, 34pt), align: (left, center, right), left, middle, right),
+    grid(columns: (1fr, 34pt, 34pt), align: (left, center, right), name, mark, amount),
   )
   block(breakable: false, width: 100%, spacing: 0pt, {
     block(width: 100%, fill: pale, radius: 6pt, inset: 8pt, spacing: 0pt, {
@@ -73,7 +73,7 @@
   scale-note: [Unweighted 4.0 scale: A = 4, B = 3, C = 2, D = 1, F = 0. A plus adds 0.3 and a minus takes 0.3 away; A+ counts as 4.],
   statement: [This transcript was prepared by the student's parent, who is responsible for the education recorded here.],
   paper: "us-letter",
-  font: ("Inter", "Arial", "Libertinus Serif"),
+  font: ("Inter", "Libertinus Serif"),
   body,
 ) = {
   set document(title: "High school transcript: " + student)
