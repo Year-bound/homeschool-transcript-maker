@@ -1,0 +1,109 @@
+% Homeschool High School Transcript, one page
+% Fill in the parts marked EDIT. Everything on this sample is made up.
+% Template by Yearbound (https://yearbound.org). License: CC BY 4.0.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{array,booktabs,xcolor,microtype,tabularx}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\definecolor{ink}{HTML}{12372B}
+\definecolor{soft}{HTML}{4A5F57}
+\color{ink}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+
+% ---------- EDIT: student and school ----------
+\newcommand{\StudentName}{Avery Example}
+\newcommand{\BirthDate}{May 14, 2009}
+\newcommand{\GraduationDate}{June 5, 2027}
+\newcommand{\SchoolName}{Example Family Homeschool}
+\newcommand{\SchoolAddress}{100 Sample Street, Springfield, OH 45501}
+\newcommand{\SchoolContact}{parent@example.com, (555) 010-0100}
+\newcommand{\TotalCredits}{24.0}
+\newcommand{\CumulativeGPA}{3.79}
+
+% \Year{Grade 9}{2023--24}{ rows }{credits}{GPA}
+\newcommand{\Year}[5]{%
+  \begin{minipage}[t]{0.475\textwidth}
+    {\large #1}\hfill{\color{soft}#2}\par\vspace{4pt}
+    \begin{tabularx}{\linewidth}{@{}Xcr@{}}
+      \toprule
+      Course & Grade & Credit \\
+      \midrule
+      #3
+      \midrule
+      Year GPA #5 & & #4 \\
+      \bottomrule
+    \end{tabularx}
+  \end{minipage}}
+
+\begin{document}
+
+{\LARGE High School Transcript}\par\vspace{16pt}
+
+\begin{tabularx}{\textwidth}{@{}>{\color{soft}}lX>{\color{soft}}lX@{}}
+  Student & \StudentName & School & \SchoolName \\[3pt]
+  Date of birth & \BirthDate & Address & \SchoolAddress \\[3pt]
+  Graduation & \GraduationDate & Contact & \SchoolContact \\
+\end{tabularx}
+
+\vspace{26pt}
+
+% ---------- EDIT: courses, grades and credits ----------
+\Year{Grade 9}{2023--24}{%
+  English 9 & A & 1.0 \\
+  Algebra I & B & 1.0 \\
+  Biology with Lab & A & 1.0 \\
+  World History & A & 1.0 \\
+  Spanish I & A & 1.0 \\
+  Physical Education & A & 1.0 \\}{6.0}{3.83}\hfill
+\Year{Grade 10}{2024--25}{%
+  English 10 & A & 1.0 \\
+  Geometry & B & 1.0 \\
+  Chemistry with Lab & B & 1.0 \\
+  US History & A & 1.0 \\
+  Spanish II & A & 1.0 \\
+  Studio Art & A & 1.0 \\}{6.0}{3.67}
+
+\vspace{26pt}
+
+\Year{Grade 11}{2025--26}{%
+  American Literature & A & 1.0 \\
+  Algebra II & B & 1.0 \\
+  Physics with Lab & A & 1.0 \\
+  Government & A & 0.5 \\
+  Economics & A & 0.5 \\
+  Spanish III & A & 1.0 \\
+  Computer Science & A & 1.0 \\}{6.0}{3.83}\hfill
+\Year{Grade 12}{2026--27}{%
+  British Literature & A & 1.0 \\
+  Precalculus & B & 1.0 \\
+  Environmental Science & A & 1.0 \\
+  Psychology & A & 1.0 \\
+  Statistics & A & 1.0 \\
+  Music Theory & A & 0.5 \\
+  Health & A & 0.5 \\}{6.0}{3.83}
+
+\vspace{26pt}
+
+\begin{tabularx}{\textwidth}{@{}>{\color{soft}}lX>{\color{soft}}lX@{}}
+  Total credits & \TotalCredits & Cumulative GPA & \CumulativeGPA{} (unweighted, 4.0 scale) \\
+\end{tabularx}
+
+\vspace{8pt}
+{\small\color{soft} Grading scale: A = 90 to 100 (4.0), B = 80 to 89 (3.0), C = 70 to 79 (2.0), D = 60 to 69 (1.0). One credit is about 120 to 180 hours of work.}
+
+\vfill
+This transcript was prepared by the student's parent, who is responsible for the education recorded here.
+
+\vspace{40pt}
+\begin{tabularx}{\textwidth}{@{}X@{\hspace{24pt}}p{1.8in}@{}}
+  \hrulefill & \hrulefill \\
+  {\small Parent signature} & {\small Date} \\
+\end{tabularx}
+
+\end{document}
